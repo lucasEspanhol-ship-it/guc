@@ -1,0 +1,133 @@
+{
+  "info": {
+    "_postman_id": "6e4bced4-4489-4a55-9459-9a58c41e5cf0",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54507971",
+    "_collection_link": "https://go.postman.co/collection/54507971-6e4bced4-4489-4a55-9459-9a58c41e5cf0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nickname\":\"ShadowHunter\",\"email\":\"shadow@game.com\",\"jogoFavorito\":\"LeagueofLegends\",\r\n\"nivel\":\"45\"\r\n\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8083/usuarios",
+          "host": [
+            "localhost"
+          ],
+          "port": "8083",
+          "path": [
+            "usuarios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nickname\":\"FireMage\",\"email\":\"fire@game.com\",\"jogoFavorito\":\"World ofWarcraft\",\r\n\"nivel\":78\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8083/usua\nrios\n",
+          "host": [
+            "localhost"
+          ],
+          "port": "8083",
+          "path": [
+            "usua\nrios\n"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nickname\":\"ShadowHunterPro\",\"email\":\"shadow@game.c\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8083/usuarios/1",
+          "host": [
+            "localhost"
+          ],
+          "port": "8083",
+          "path": [
+            "usuarios",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
